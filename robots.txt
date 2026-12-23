@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aniket-patil-portfolio-rho.vercel.app/sitemap.xml
