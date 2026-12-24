@@ -2,44 +2,73 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Aniket Patil | Data Analyst Portfolio | SQL, Python &amp; Power BI</title>
-<meta name="description" content="Explore Aniket Patil’s data analytics projects in Kolhapur, India. See how he uses SQL, Python and Power BI to study customer churn, retail sales and supply chains.">
-<link rel="canonical" href="https://aniket-patil-portfolio-rho.vercel.app/">
+<meta name="description" content="Aniket Patil is a data analyst based in Kolhapur, India. Explore his SQL, Python and Power BI projects on customer churn, Blinkit sales and supply chain performance.">
+<meta name="author" content="Aniket Patil">
 <meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://aniket-patil-portfolio-rho.vercel.app/">
+<link rel="icon" type="image/png" sizes="96x96" href="/ap-icon.png">
+<meta property="og:site_name" content="Aniket Patil">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Aniket Patil | Data Analyst Portfolio | SQL, Python &amp; Power BI">
+<meta property="og:description" content="Aniket Patil is a data analyst based in Kolhapur, India. Explore his SQL, Python and Power BI projects on customer churn, Blinkit sales and supply chain performance.">
 <meta property="og:url" content="https://aniket-patil-portfolio-rho.vercel.app/">
-<meta property="og:description" content="Explore Aniket Patil’s data analytics projects in Kolhapur, India. See how he uses SQL, Python and Power BI to study customer churn, retail sales and supply chains.">
-<meta property="og:image" content="https://avatars.githubusercontent.com/u/197466585?s=800">
+<meta property="og:image" content="https://aniket-patil-portfolio-rho.vercel.app/aniket-patil.jpg">
+<meta property="og:image:width" content="460">
+<meta property="og:image:height" content="460">
 <meta property="og:image:alt" content="Aniket Patil">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  "url": "https://aniket-patil-portfolio-rho.vercel.app/",
-  "name": "Aniket Patil | Data Analyst Portfolio | SQL, Python & Power BI",
-  "primaryImageOfPage": {
-    "@type": "ImageObject",
-    "contentUrl": "https://avatars.githubusercontent.com/u/197466585?s=800"
-  },
-  "mainEntity": {
-    "@type": "Person",
-    "name": "Aniket Patil",
-    "url": "https://aniket-patil-portfolio-rho.vercel.app/",
-    "image": "https://avatars.githubusercontent.com/u/197466585?s=800",
-    "sameAs": [
-      "https://github.com/aniket099868",
-      "https://www.linkedin.com/in/aniketpatil41/"
-    ],
-    "knowsAbout": [
-      "SQL",
-      "Python",
-      "Power BI",
-      "Data analysis"
-    ]
-  }
+  "@graph": [
+    {
+      "@id": "https://aniket-patil-portfolio-rho.vercel.app/#website",
+      "@type": "WebSite",
+      "url": "https://aniket-patil-portfolio-rho.vercel.app/",
+      "name": "Aniket Patil",
+      "alternateName": "Aniket Patil Portfolio"
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://aniket-patil-portfolio-rho.vercel.app/#profile",
+      "url": "https://aniket-patil-portfolio-rho.vercel.app/",
+      "name": "Aniket Patil | Data Analyst Portfolio | SQL, Python & Power BI",
+      "description": "Aniket Patil is a data analyst based in Kolhapur, India. Explore his SQL, Python and Power BI projects on customer churn, Blinkit sales and supply chain performance.",
+      "isPartOf": {
+        "@id": "https://aniket-patil-portfolio-rho.vercel.app/#website"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "contentUrl": "https://aniket-patil-portfolio-rho.vercel.app/aniket-patil.jpg",
+        "url": "https://aniket-patil-portfolio-rho.vercel.app/aniket-patil.jpg",
+        "width": 460,
+        "height": 460
+      },
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Aniket Patil",
+        "url": "https://aniket-patil-portfolio-rho.vercel.app/",
+        "image": "https://aniket-patil-portfolio-rho.vercel.app/aniket-patil.jpg",
+        "sameAs": [
+          "https://github.com/aniket099868",
+          "https://www.linkedin.com/in/aniketpatil41/"
+        ],
+        "knowsAbout": [
+          "SQL",
+          "Python",
+          "Power BI",
+          "Data analysis"
+        ],
+        "@id": "https://aniket-patil-portfolio-rho.vercel.app/#aniket",
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Kolhapur, India"
+        }
+      }
+    }
+  ]
 }
 </script>
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css">
 <script defer src="wave.js"></script><script defer src="app.js"></script>
 </head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -71,7 +100,7 @@
 <div class="kicker"><span>Featured analysis</span><span>7,032 customers</span></div>
 <h2>Customer churn</h2>
 <div class="chartnav"><span>Churn rate</span><div class="filters" aria-label="Group customers by"><button aria-pressed="true">Contract</button><button aria-pressed="false">Tenure</button></div></div>
-<div id="plot" aria-live="polite"></div>
+<div id="plot" data-nosnippet aria-live="polite"></div>
 <button id="explore">Explore case study <span aria-hidden="true">↗</span></button>
 </section>
 <button class="icon" id="pause" aria-label="Pause animation"><svg viewBox="0 0 24 24"><path d="M8 6v12M16 6v12"/></svg></button>
@@ -81,7 +110,7 @@
 <div class="grid" id="cards"></div>
 </section>
 <section id="about" class="block"><div class="wrap split"><div><div class="eyebrow">Background</div><h2>Education &amp; skills</h2>
-<div class="byline"><img src="https://avatars.githubusercontent.com/u/197466585?s=192" loading="lazy" alt="" onerror="this.hidden=true"><div><b>Aniket Patil</b><small>B.Tech · CSE (AI &amp; ML) · Class of 2027</small></div></div>
+<div class="byline"><img src="aniket-patil.jpg" width="65" height="65" alt="Aniket Patil" onerror="this.hidden=true"><div><b>Aniket Patil</b><small>B.Tech · CSE (AI &amp; ML) · Class of 2027</small></div></div>
 <p>I'm a final-year student at Bharati Vidyapeeth’s College of Engineering, Kolhapur. I enjoy taking a question like “Which customers are leaving?” from the first SQL query to a dashboard someone can use.</p>
 <p>My development internships taught me to handle messy inputs and think about the people using my work. I also lead Arxion Ops, a student project building a security gateway for AI applications.</p></div>
 <div class="stack"><h3>Technical skills</h3>
